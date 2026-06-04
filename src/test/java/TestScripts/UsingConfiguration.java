@@ -1,0 +1,17 @@
+package TestScripts;
+
+import org.openqa.selenium.By;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import com.crm.BaseClass.Base;
+
+public class UsingConfiguration extends Base{
+  @Test
+  public void ts_001(){
+	 
+	  driver.findElement(By.id("small-searchterms")).sendKeys("Configure");
+	  driver.findElement(By.cssSelector(".button-1.search-box-button")).click();
+	  System.out.println("Test case");
+  }
+}
